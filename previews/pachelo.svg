@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" role="img" aria-label="Placeholder preview for Pachelo Scanner">
+  <rect width="480" height="280" fill="#101923"/>
+  <rect x="1" y="1" width="478" height="278" fill="none" stroke="#263647" stroke-width="2"/>
+  <!-- grid -->
+  <g stroke="#263647" stroke-opacity="0.35" stroke-width="1">
+    <path d="M60 0V280M120 0V280M180 0V280M240 0V280M300 0V280M360 0V280M420 0V280"/>
+    <path d="M0 56H480M0 112H480M0 168H480M0 224H480"/>
+  </g>
+  <!-- log pipeline -->
+  <g font-family="monospace" font-size="11">
+    <rect x="30" y="40" width="120" height="34" rx="5" fill="#172433" stroke="#263647"/>
+    <text x="90" y="61" text-anchor="middle" fill="#94A3B8">APACHE LOGS</text>
+    <g stroke="#263647" stroke-width="1.5" fill="none">
+      <path d="M150 57 C 175 57, 175 90, 200 90"/>
+      <path d="M150 90 H 200"/>
+      <path d="M150 123 C 175 123, 175 90, 200 90"/>
+    </g>
+    <rect x="200" y="72" width="120" height="36" rx="5" fill="#172433" stroke="#FB923C" stroke-opacity="0.6"/>
+    <text x="260" y="88" text-anchor="middle" fill="#F8FAFC">ANN MODEL</text>
+    <text x="260" y="101" text-anchor="middle" font-size="8" fill="#94A3B8">anomaly detection</text>
+    <g stroke="#263647" stroke-width="1.5" fill="none">
+      <path d="M320 90 C 345 90, 345 60, 370 60"/>
+      <path d="M320 90 C 345 90, 345 122, 370 122"/>
+    </g>
+    <rect x="370" y="44" width="90" height="32" rx="5" fill="#172433" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="415" y="64" text-anchor="middle" font-size="10" fill="#38BDF8">ALERT</text>
+    <rect x="370" y="106" width="90" height="32" rx="5" fill="#172433" stroke="#263647"/>
+    <text x="415" y="126" text-anchor="middle" font-size="10" fill="#94A3B8">CSV REPORT</text>
+    <text x="240" y="200" text-anchor="middle" fill="#F8FAFC">PACHELO</text>
+    <text x="240" y="218" text-anchor="middle" font-size="8" fill="#94A3B8">PREVIEW IMAGE</text>
+  </g>
+</svg>
